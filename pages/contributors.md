@@ -178,3 +178,4 @@ Thank you to everyone who's volunteered their time for the project -- we've had 
 - Dr. Gudrun Wirtz, Bayerische Staatsbibliothek, München
 - Laura Wrubel, Stanford University
 - Talia Zajac, University of Manchester
+- Xenia Leonteva, School of Film, Media and Theater, Georgia State University
