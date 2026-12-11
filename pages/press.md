@@ -20,6 +20,7 @@ Media inquiries can be directed to the project admins at **info@sucho.org**.
 
 ## Articles
 
+- Rakityanskaya, Anna. ["Archiving Internet Memes of the Russian Invasion of Ukraine: Issues in the Preservation of Born-digital Ephemera and the Case of the SUCHO Meme Wall,"](https://www.uni-muenster.de/KFG-Zugang/en/publikationen/accesspoints/019_rakityanskaya.html) *Access Points* 19. DOI: https://doi.org/10.17879/02968544753.
 - Pilyarchuk, Kateryna. ["Conceptualizing the Aggressor as an Animal: Metaphors, Memes, and the Russo-Ukrainian War,"](https://www.tandfonline.com/doi/full/10.1080/10926488.2025.2526624) *Metaphor and Symbol*, 41:1, (January 2, 2026): 39-61. DOI: 10.1080/10926488.2025.2526624
 - Beshero-Bondar, Elisa. ["Digital Ephemerality in Wartime: Reflections on Archiving, Text Encoding, and Teaching Digital Humanities in the 2020s,"](https://doi.org/10.1108/978-1-83797-811-320251009) *Communicating Resiliency and Efficacy in a Digital Age: Mediated Communities* (2025). DOI: https://doi.org/10.1108/978-1-83797-811-320251009.
 - Wirtz, Gudrun Tatjana. ["Saving Ukrainian Cultural Heritage Online (SUCHO)"](https://doi.org/10.1515/pdtc-2025-0049 ) _Preservation, Digital Technology & Culture_ (2025). DOI: https://doi.org/10.1515/pdtc-2025-0049. 
